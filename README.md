@@ -48,4 +48,4 @@ CC0 1.0 Universal（パブリックドメイン）です。複製、改変、再
 
 なお、収録されている人名・グループ名そのものに関する商標などの権利は、CC0 の対象外です。本辞書は各事務所・グループの公式なものではありません。
 
-Google および Google 日本語入力は Google LLC、Microsoft および Microsoft IME は Microsoft、ATOK は株式会社ジャストシステム、macOS は Apple Inc. の商標です。Mozkey、SKK、GitHub は各権利者の商標または名称です。本辞書は各社の公式なものではなく、公認や提携を示すものではありません。
+Google および Google 日本語入力は Google LLC、Microsoft および Microsoft IME は Microsoft、ATOK は株式会社ジャストシステム、macOS は Apple Inc. の商標です。Mozkey、GitHub は各権利者の商標または名称です。本辞書は各社の公式なものではなく、公認や提携を示すものではありません。
