@@ -42,13 +42,13 @@ Google 日本語入力の辞書ツールからインポートできます。読�
 
 誤り、読み違い、追加希望は GitHub の Issue で受け付けます。訂正の根拠として、公式プロフィールなど確認できる情報源を添えていただけると助かります。Pull Request も歓迎します。調査して更新するのは女性アイドルと女優だけですが、Pull Request ならそれ以外も対応します。悩む場合は Discussion を使ってください。SNS でも受け付けます。
 
-- X: https://x.com/syounisukesue
-- Instagram: https://www.instagram.com/sukesue
-- Threads: https://www.threads.com/@sukesue
-- Bluesky: https://bsky.app/profile/sukesue.bsky.social
-- fedibird: https://fedibird.com/@sukesue
-- kmy.blue: https://kmy.blue/@sukesue
-- misskey.io: https://misskey.io/@sukesue
+- X: [@syounisukesue](https://x.com/syounisukesue)
+- Instagram: [@sukesue](https://www.instagram.com/sukesue)
+- Threads: [@sukesue](https://www.threads.com/@sukesue)
+- Bluesky: [@sukesue.bsky.social](https://bsky.app/profile/sukesue.bsky.social)
+- fedibird: [@sukesue@fedibird.com](https://fedibird.com/@sukesue)
+- kmy.blue: [@sukesue@kmy.blue](https://kmy.blue/@sukesue)
+- misskey.io: [@sukesue@misskey.io](https://misskey.io/@sukesue)
 
 Threads は Fediverse 連携が有効です。fedibird、kmy.blue、misskey.io と Threads は ActivityPub 対応で、他の ActivityPub 対応サービスからも連絡できます。
 
