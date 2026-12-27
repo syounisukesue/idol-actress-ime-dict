@@ -2,7 +2,7 @@
 
 誤りの訂正、読みの追加、未収録の人物やグループの追加を歓迎します。1 件だけの提案でも構いません。
 
-判断に迷う場合は[Discussion](https://github.com/syounisukesue/idol-actress-ime-dict/discussions) で相談してください。誤りや追加希望は [Issue](https://github.com/syounisukesue/idol-actress-ime-dict/issues) でも受け付けます。
+判断に迷う場合は [Discussion](https://github.com/syounisukesue/idol-actress-ime-dict/discussions) で相談してください。誤りや追加希望は [Issue](https://github.com/syounisukesue/idol-actress-ime-dict/issues) でも受け付けます。
 
 ## 収録範囲
 
