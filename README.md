@@ -40,7 +40,17 @@ Google 日本語入力の辞書ツールからインポートできます。読�
 
 ## 訂正の受け付け
 
-誤り、読み違い、追加希望は GitHub の Issue で受け付けます。訂正の根拠として、公式プロフィールなど確認できる情報源を添えていただけると助かります。Pull Request も歓迎します。
+誤り、読み違い、追加希望は GitHub の Issue で受け付けます。訂正の根拠として、公式プロフィールなど確認できる情報源を添えていただけると助かります。Pull Request も歓迎します。調査して更新するのは女性アイドルと女優だけですが、Pull Request ならそれ以外も対応します。悩む場合は Discussion を使ってください。SNS でも受け付けます。
+
+- X: https://x.com/syounisukesue
+- Instagram: https://www.instagram.com/sukesue
+- Threads: https://www.threads.com/@sukesue
+- Bluesky: https://bsky.app/profile/sukesue.bsky.social
+- fedibird: https://fedibird.com/@sukesue
+- kmy.blue: https://kmy.blue/@sukesue
+- misskey.io: https://misskey.io/@sukesue
+
+Threads は Fediverse 連携が有効です。ActivityPub 対応の 3 つと Threads は、他の ActivityPub 対応サービスからも連絡できます。
 
 ## ライセンス
 
@@ -48,4 +58,4 @@ CC0 1.0 Universal（パブリックドメイン）です。複製、改変、再
 
 なお、収録されている人名・グループ名そのものに関する商標などの権利は、CC0 の対象外です。本辞書は各事務所・グループの公式なものではありません。
 
-Google および Google 日本語入力は Google LLC、Microsoft および Microsoft IME は Microsoft、ATOK は株式会社ジャストシステム、macOS は Apple Inc. の商標です。Mozkey、GitHub は各権利者の商標または名称です。本辞書は各社の公式なものではなく、公認や提携を示すものではありません。
+Google および Google 日本語入力は Google LLC、Microsoft および Microsoft IME は Microsoft、ATOK は株式会社ジャストシステム、macOS は Apple Inc. の商標です。Mozkey、GitHub、X、Instagram、Threads、Bluesky、fedibird、kmy.blue、misskey.io は各権利者の商標または名称です。本辞書は各社の公式なものではなく、公認や提携を示すものではありません。
