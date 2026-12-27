@@ -40,7 +40,7 @@ Google 日本語入力の辞書ツールからインポートできます。読�
 
 ## 訂正の受け付け
 
-誤り、読み違い、追加希望は GitHub の Issue で受け付けます。訂正の根拠として、公式プロフィールなど確認できる情報源を添えていただけると助かります。Pull Request も歓迎します。調査して更新するのは女性アイドルと女優だけですが、Pull Request ならそれ以外も対応します。悩む場合は Discussion を使ってください。SNS でも受け付けます。
+誤り、読み違い、追加希望は GitHub の [Issue](https://github.com/syounisukesue/idol-actress-ime-dict/issues) で受け付けます。訂正の根拠として、公式プロフィールなど確認できる情報源を添えてください。[Pull Request](https://github.com/syounisukesue/idol-actress-ime-dict/pulls) も歓迎します。調査して更新する対象は女性アイドルと女優に限りますが、Pull Request ではそれ以外も受け付けます。判断に迷う場合は [Discussion](https://github.com/syounisukesue/idol-actress-ime-dict/discussions) を使ってください。SNS でも受け付けます。
 
 - X: [@syounisukesue](https://x.com/syounisukesue)
 - Instagram: [@sukesue](https://www.instagram.com/sukesue)
