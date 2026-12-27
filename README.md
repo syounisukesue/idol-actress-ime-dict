@@ -50,7 +50,7 @@ Google 日本語入力の辞書ツールからインポートできます。読�
 - kmy.blue: https://kmy.blue/@sukesue
 - misskey.io: https://misskey.io/@sukesue
 
-Threads は Fediverse 連携が有効です。ActivityPub 対応の 3 つと Threads は、他の ActivityPub 対応サービスからも連絡できます。
+Threads は Fediverse 連携が有効です。fedibird、kmy.blue、misskey.io と Threads は ActivityPub 対応で、他の ActivityPub 対応サービスからも連絡できます。
 
 ## ライセンス
 
