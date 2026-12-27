@@ -52,6 +52,8 @@ Google 日本語入力の辞書ツールからインポートできます。読�
 
 Threads は Fediverse 連携が有効です。fedibird、kmy.blue、misskey.io と Threads は ActivityPub 対応で、他の ActivityPub 対応サービスからも連絡できます。
 
+貢献の方法、収録範囲、今後の予定は [CONTRIBUTING.md](CONTRIBUTING.md) にまとめています。確認に使う情報源の例は [docs/sources.md](docs/sources.md) にあります。
+
 ## ライセンス
 
 CC0 1.0 Universal（パブリックドメイン）です。複製、改変、再配布、商用利用を含め、自由に使えます。出典表記も不要です。詳細は [LICENSE](LICENSE) を参照してください。
